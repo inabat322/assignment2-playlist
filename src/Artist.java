@@ -30,7 +30,7 @@ public class Artist {
     public String getGenre() {
         return genre;
     }
-    public int getDebutyear() {
+    public int getDebutYear() {
         return debutYear;
     }
     public boolean isActiveIn( int year) {
